@@ -1,0 +1,21 @@
+            body{
+                display: flexbox;
+                text-align: center;
+                font-family: 'Times New Roman' ;
+                border: 3px solid;
+                border-color: gray;
+            }
+            h1{
+                color: red;
+                background-color: rgb(255, 178, 241);
+                margin-left: 100px;
+                margin-right: 100px;
+            }
+            p3{
+                font-style: italic;
+                color: blue;
+            }
+            hr{
+                width: 50%;
+                color: blue;
+            }
