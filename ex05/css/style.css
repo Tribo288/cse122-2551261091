@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  background-color: #ffffff;
+  color: #111111;
+  padding: 24px 16px;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+  font-weight: 700;
+}
+
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.cot-trai img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nhan-muc {
+  display: inline-block;
+  background-color: #FFC0CB;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 4px 10px;
+  margin-bottom: 10px;
+}
+
+.ds-vuong {
+  list-style-type: square;
+  line-height: 1.9;
+  padding-left: 24px;
+  margin-bottom: 18px;
+}
+
+.ds-tron {
+  list-style-type: circle;
+  line-height: 1.9;
+  padding-left: 24px;
+  margin-bottom: 20px;
+}
+
+.ban-quyen {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.ban-quyen p {
+  color: #0000EE;
+  text-decoration: underline;
+  font-size: 15px;
+}

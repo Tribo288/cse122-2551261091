@@ -1,0 +1,139 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+.tieu-de-trang {
+  padding: 16px 24px;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.tieu-de-trang h1 {
+  color: #1668C1;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.khung-chinh {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  min-height: calc(100vh - 65px);
+}
+
+.menu-trai {
+  background-color: #f3f7fc;
+  border-right: 1px solid #d1d5db;
+  padding: 18px 16px;
+}
+
+.tieu-de-menu {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.menu-trai ul {
+  list-style: none;
+}
+
+.menu-trai li {
+  margin-bottom: 10px;
+}
+
+.menu-trai a {
+  color: #1668C1;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.menu-trai a:hover {
+  text-decoration: underline;
+}
+
+.noi-dung-chinh {
+  padding: 18px 24px;
+}
+
+.chuyen-muc {
+  margin-bottom: 24px;
+}
+
+.thanh-chuyen-muc {
+  background-color: #1668C1;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 3px;
+  margin-bottom: 12px;
+}
+
+.bai-viet {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 16px;
+  align-items: start;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.bai-viet-don {
+  grid-template-columns: 1fr;
+}
+
+.tom-tat h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.tom-tat h3 a {
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.tom-tat h3 a:hover {
+  text-decoration: underline;
+}
+
+.tom-tat p {
+  font-size: 13.5px;
+  color: #374151;
+}
+
+.bai-viet img {
+  width: 140px;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.ve-dau-trang {
+  text-align: right;
+  margin-top: 8px;
+}
+
+.ve-dau-trang a {
+  color: #1668C1;
+  font-size: 12.5px;
+  text-decoration: none;
+}
+
+.ve-dau-trang a:hover {
+  text-decoration: underline;
+}
