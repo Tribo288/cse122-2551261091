@@ -1,0 +1,10 @@
+PHOTO SOURCES (Wikimedia Commons)
+
+1. Ha Long Bay — https://commons.wikimedia.org/wiki/File:HaLongBay.JPG
+2. Son Doong Cave — https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_by_Daniel_Burka.jpg
+3. Ban Gioc Falls — https://commons.wikimedia.org/wiki/File:Ban_Gioc_Falls.jpg
+4. Fansipan / Hoang Lien Son range — https://commons.wikimedia.org/wiki/File:Fansipan-vietnam.jpg
+5. Mekong Delta River — https://commons.wikimedia.org/wiki/File:Mekong_Delta_River.jpg
+6. Phong Nha Cave — https://commons.wikimedia.org/wiki/File:Phong_nha_cave.jpg
+
+Please check each file page for its current author and license terms before redistribution. The image assets are not bundled because the build environment could not establish an internet connection to download them. The web page references the photographs directly from Wikimedia Commons.
