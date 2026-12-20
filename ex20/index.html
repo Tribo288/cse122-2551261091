@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <div class="khung-anh">
+      <img id="anh-thu-nghiem" data-effect="gray" src="images/hoahong.gif" alt="Hoa hồng">
+      <p>Special For You</p>
+    </div>
+
+    <div class="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+      <button type="button" class="active" data-effect="gray">Gray</button>
+      <button type="button" data-effect="xray">Xray</button>
+      <button type="button" data-effect="invert">Invert</button>
+      <button type="button" data-effect="flip-h">FlipH</button>
+      <button type="button" data-effect="flip-v">FlipV</button>
+      <button type="button" data-effect="glow">Glow</button>
+      <button type="button" data-effect="shadow">Shadow</button>
+      <button type="button" data-effect="bold-shadow">Bold Shadow</button>
+      <button type="button" data-effect="drop-shadow">DropShadow</button>
+      <button type="button" data-effect="blur">Blur</button>
+      <button type="button" data-effect="wave">Wave</button>
+      <button type="button" data-effect="mask">Mask</button>
+      <button type="button" data-effect="alpha">Alpha</button>
+    </div>
+  </main>
+
+  <svg width="0" height="0" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.015 0.05" numOctaves="2" seed="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="20"/>
+    </filter>
+  </svg>
+
+  <script>
+    const image = document.getElementById("anh-thu-nghiem");
+    const buttons = document.querySelectorAll(".thanh-nut button");
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        buttons.forEach((item) => item.classList.remove("active"));
+        button.classList.add("active");
+        image.dataset.effect = button.dataset.effect;
+      });
+    });
+  </script>
+</body>
+</html>
