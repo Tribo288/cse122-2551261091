@@ -1,0 +1,27 @@
+body {
+  font-family: Georgia, serif;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.khung { text-align: center; }
+.dong-ho {
+  background: #000000;
+  padding: 24px 32px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dong-ho img { width: 42px; height: auto; }
+.dong-ho img.hai-cham { width: 20px; }
+.chao {
+  margin-top: 20px;
+  background: #fff;
+  padding: 16px 32px;
+  border-radius: 10px;
+  color: #b91c1c;
+  font-size: 36px;
+}

@@ -1,0 +1,45 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: monospace;
+  background: #1f2937;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.may-tinh {
+  width: 320px;
+  background: #111827;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+.man-hinh {
+  background: #022c22;
+  color: #4ade80;
+  text-align: right;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  min-height: 82px;
+}
+.phep-tinh { font-size: 16px; min-height: 22px; opacity: 0.85; word-break: break-all; }
+.ket-qua { font-size: 34px; font-weight: bold; }
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+button {
+  background: #25313f;
+  color: #fff;
+  border: none;
+  padding: 16px 0;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button.op { background: #0d6efd; }
+button.nut-c { background: #dc2626; }
+button.nut-bang { background: #16a34a; }
+button.span-2 { grid-column: span 2; }
