@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ứng dụng quản lý danh sách việc cần làm">
+  <title>Danh sách việc cần làm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <article class="ung-dung">
+      <header>
+        <h1>Danh sách việc cần làm</h1>
+        <p>Quản lý công việc của bạn mỗi ngày</p>
+      </header>
+
+      <form class="thanh-nhap" id="form-cong-viec">
+        <label class="sr-only" for="nhap-cong-viec">Tên công việc</label>
+        <input
+          type="text"
+          id="nhap-cong-viec"
+          name="cong-viec"
+          placeholder="Nhập công việc mới..."
+          autocomplete="off"
+          required
+        >
+        <button type="submit">Thêm</button>
+      </form>
+
+      <ul class="danh-sach" id="danh-sach-cong-viec"></ul>
+
+      <footer class="chan-trang" id="thong-ke">
+        Còn 0 việc chưa hoàn thành
+      </footer>
+    </article>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
