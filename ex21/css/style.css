@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 24px;
+  background: #f4f4f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cong-thong-tin {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  grid-template-columns: 200px 1fr 180px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.banner {
+  grid-area: banner;
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 18px;
+  background: #c62828 url("../images/Nen_banner.jpg") center / cover;
+  color: #ffffff;
+}
+
+.banner img {
+  width: 82px;
+  height: 68px;
+  object-fit: contain;
+}
+
+.banner h1 {
+  font-size: 22px;
+}
+
+.menu {
+  grid-area: menu;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(#c62828, #8e0000);
+}
+
+.menu a {
+  padding: 13px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.noi-dung {
+  grid-area: main;
+  min-height: 500px;
+  padding: 22px 28px;
+}
+
+.noi-dung h2 {
+  margin-bottom: 12px;
+  color: #c62828;
+}
+
+.thanh-chu-de {
+  margin-bottom: 18px;
+  padding: 10px 14px;
+  border-radius: 4px;
+  background: #ffecb3;
+}
+
+.noi-dung section {
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  background: #fafafa;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.noi-dung section p + p {
+  margin-top: 14px;
+}
+
+.qc {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.qc img {
+  width: 100%;
+  border: 1px solid #d1d5db;
+}
+
+@media (max-width: 760px) {
+  body {
+    padding: 12px;
+  }
+
+  .cong-thong-tin {
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+    grid-template-columns: 1fr;
+  }
+
+  .banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .qc {
+    flex-direction: row;
+  }
+}
