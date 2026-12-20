@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #e5e7eb;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.may-tinh {
+  width: 320px;
+  padding: 18px;
+  border-radius: 16px;
+  background: #111827;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+  min-height: 92px;
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #022c22;
+  color: #4ade80;
+  text-align: right;
+  overflow: hidden;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.phep-tinh {
+  min-height: 24px;
+  color: #86efac;
+  font-size: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ket-qua {
+  margin-top: 6px;
+  font-size: 34px;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.nut {
+  min-height: 52px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.08s ease;
+}
+
+.nut:hover {
+  filter: brightness(1.12);
+}
+
+.nut:active {
+  transform: translateY(1px);
+}
+
+.nut:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.nut-so {
+  background: #25313f;
+}
+
+.nut-phep-tinh {
+  background: #0d6efd;
+}
+
+.nut-xoa {
+  background: #dc2626;
+}
+
+.nut-bang {
+  background: #16a34a;
+}
+
+.nut-so-khong {
+  grid-column: span 2;
+}
