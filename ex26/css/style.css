@@ -1,0 +1,293 @@
+/* Tùy chỉnh giao diện cho Bài 26 */
+:root {
+  --page-bg: #f4f6f8;
+  --success: #12a85b;
+  --success-dark: #078746;
+  --success-soft: #e8f7ee;
+  --text: #263238;
+  --muted-border: #d9dee3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  background: var(--page-bg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.bg-1 {
+  background-color: var(--page-bg);
+}
+
+.py-7 {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.club-card {
+  width: 100%;
+  max-width: 720px;
+  overflow: hidden;
+  border: 1px solid var(--muted-border);
+  border-radius: 0.65rem;
+  background: #fff;
+}
+
+.club-card .card-header {
+  padding: 0.9rem 1.25rem;
+  border-bottom: 0;
+  background: var(--success);
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+.fg-contrast-success {
+  color: #fff;
+}
+
+.fs-lg {
+  font-size: 1.125rem;
+}
+
+.club-card .card-body {
+  padding: 2rem;
+}
+
+.p-7 {
+  padding: 2rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.form-label,
+.form-group legend {
+  margin-bottom: 0;
+  color: #303840;
+  font-size: 0.92rem;
+}
+
+.fw-semibold {
+  font-weight: 600;
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  min-height: 2.55rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #cfd5db;
+  border-radius: 0.4rem;
+  background-color: #fff;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.92rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-control:focus {
+  outline: 0;
+  border-color: #69bd8e;
+  box-shadow: 0 0 0 0.2rem rgb(18 168 91 / 15%);
+}
+
+select.form-control {
+  appearance: auto;
+}
+
+textarea.form-control {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.form-group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form-group legend {
+  float: none;
+  width: auto;
+  margin-bottom: 0.75rem;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.gap-7 {
+  gap: 1rem 1.5rem;
+}
+
+.radio,
+.check {
+  width: 1rem;
+  height: 1rem;
+  margin: 0 0.35rem 0 0;
+  accent-color: var(--success);
+  vertical-align: -0.12rem;
+  cursor: pointer;
+}
+
+.form-field label:not(.form-label) {
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.commitment-field {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+
+.commitment-field .check {
+  flex: 0 0 auto;
+  margin-top: 0.2rem;
+}
+
+.btn-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.45rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.4rem;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.btn-solid:hover {
+  transform: translateY(-1px);
+}
+
+.theme-secondary {
+  border-color: #d8dde2;
+  background: #e9ecef;
+  color: #303840;
+}
+
+.theme-secondary:hover {
+  background: #dce1e5;
+}
+
+.theme-success {
+  border-color: var(--success);
+  background: var(--success);
+  color: #fff;
+}
+
+.theme-success:hover {
+  border-color: var(--success-dark);
+  background: var(--success-dark);
+}
+
+.alert {
+  padding: 0.9rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.45rem;
+  line-height: 1.5;
+}
+
+.alert.theme-success {
+  border-color: #a8dfbd;
+  background: var(--success-soft);
+  color: #17643a;
+}
+
+.d-none {
+  display: none !important;
+}
+
+.text-end {
+  text-align: right;
+}
+
+.me-3 {
+  margin-right: 0.75rem;
+}
+
+.mt-5 {
+  margin-top: 1.5rem;
+}
+
+.mb-0 {
+  margin-bottom: 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: -0.5rem;
+}
+
+.row > * {
+  padding: 0.5rem;
+}
+
+.g-5 {
+  row-gap: 0.5rem;
+}
+
+.col-12 {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .md\:col-6 {
+    width: 50%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .py-7 {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .club-card .card-body,
+  .p-7 {
+    padding: 1.25rem;
+  }
+
+  .club-card .card-header {
+    padding: 0.8rem 1rem;
+  }
+
+  .text-end {
+    display: flex;
+    gap: 0.6rem;
+  }
+
+  .text-end .btn-solid {
+    flex: 1;
+    margin-right: 0;
+  }
+}
+
+/* Trạng thái kiểm tra dữ liệu theo yêu cầu data-bs-validate. */
+form[data-bs-validate] :user-invalid {
+  border-color: #dc3545;
+}
+
+form[data-bs-validate] :user-invalid:focus {
+  box-shadow: 0 0 0 0.2rem rgb(220 53 69 / 15%);
+}
