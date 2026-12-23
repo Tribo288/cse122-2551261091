@@ -67,12 +67,13 @@ Trang cần kết nối internet để tải Bootstrap CSS và JavaScript từ C
 - Tại màn hình nhỏ hơn 768px, các thẻ xếp chồng theo chiều dọc.
 - Ba ảnh luôn có chiều cao 180px và được cắt vừa khung bằng `object-fit: cover`.
 
-## Bài 27–30
+## Bài 26–30
 
 Các bài tiếp theo được tổ chức cùng quy ước thư mục `exNN`, dùng Bootstrap 6.0.0-alpha.2 và có README riêng mô tả cấu trúc, chức năng, cách chạy và kiểm tra:
 
 | Bài | Nội dung | Thư mục |
 |---|---|---|
+| 26 | Biểu mẫu đăng ký CLB với kiểm tra dữ liệu | [`ex26/`](ex26/), [README](ex26/README.md) |
 | 27 | Card địa danh, Dialog chi tiết và Accordion câu hỏi thường gặp | [`ex27/`](ex27/), [README](ex27/README.md) |
 | 28 | Carousel ảnh điểm đến và Tabs giới thiệu hành trình | [`ex28/`](ex28/), [README](ex28/README.md) |
 | 29 | Bảng kết quả sinh viên responsive và phân trang | [`ex29/`](ex29/), [README](ex29/README.md) |
