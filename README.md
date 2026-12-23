@@ -66,3 +66,16 @@ Trang cần kết nối internet để tải Bootstrap CSS và JavaScript từ C
 - Tại màn hình từ 768px, ba thẻ được chia đều trên lưới 12 cột.
 - Tại màn hình nhỏ hơn 768px, các thẻ xếp chồng theo chiều dọc.
 - Ba ảnh luôn có chiều cao 180px và được cắt vừa khung bằng `object-fit: cover`.
+
+## Bài 27–30
+
+Các bài tiếp theo được tổ chức cùng quy ước thư mục `exNN`, dùng Bootstrap 6.0.0-alpha.2 và có README riêng mô tả cấu trúc, chức năng, cách chạy và kiểm tra:
+
+| Bài | Nội dung | Thư mục |
+|---|---|---|
+| 27 | Card địa danh, Dialog chi tiết và Accordion câu hỏi thường gặp | [`ex27/`](ex27/), [README](ex27/README.md) |
+| 28 | Carousel ảnh điểm đến và Tabs giới thiệu hành trình | [`ex28/`](ex28/), [README](ex28/README.md) |
+| 29 | Bảng kết quả sinh viên responsive và phân trang | [`ex29/`](ex29/), [README](ex29/README.md) |
+| 30 | Admin Dashboard với sidebar, KPI, progress và tiến độ chương | [`ex30/`](ex30/), [README](ex30/README.md) |
+
+Mở `index.html` trong thư mục bài tương ứng, hoặc chạy `python -m http.server 8000` ở thư mục gốc rồi truy cập `http://localhost:8000/exNN/`. Các trang cần Internet để tải Bootstrap từ CDN; hình ảnh bài 27 và 28 được lưu cục bộ trong từng thư mục `images/`.
